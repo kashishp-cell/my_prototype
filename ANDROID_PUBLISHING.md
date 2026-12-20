@@ -6,7 +6,7 @@ The website is wrapped as a native Android app with Capacitor. Its package ID is
 
 - The **Build Android app** GitHub Actions workflow creates `app-debug.apk` for device testing and `app-release.aab` as a release bundle artifact.
 - The release bundle is unsigned. It is not ready to upload to Google Play until it is signed with an upload key.
-- The current Capacitor Android dependencies require compile SDK 37; the app targets API 36. SDK 37 is a preview in this build environment, so confirm a stable SDK is available before a Play release. Run `npm run android:sync`, then open the `android/` project in Android Studio.
+- Local Android builds require Android Studio and Android SDK Platform 36. Run `npm run android:sync`, then open the `android/` project in Android Studio.
 
 ## Google Play release requirements
 
