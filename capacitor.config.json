@@ -1,0 +1,8 @@
+{
+  "appId": "com.myprototype.app",
+  "appName": "my_prototype",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

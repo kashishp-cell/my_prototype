@@ -19,3 +19,7 @@ Create a static production build with `npm run build`. The `dist/` folder can be
 - Physical projects involving risk should be planned with responsible adult supervision.
 
 Future AI integration should use a backend such as Python/FastAPI, keep provider credentials server-side, and use an authenticated data store such as Supabase.
+
+## Android
+
+The Android wrapper uses Capacitor. See [`ANDROID_PUBLISHING.md`](ANDROID_PUBLISHING.md) for build steps, Play Console requirements and signing guidance. The Google Play release bundle must be signed with a private upload key before submission.
