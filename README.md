@@ -1,8 +1,6 @@
 # my_prototype
 
-A React project-based invention workspace demo. It keeps ideas, research notes, design plans, build steps, user decisions and project history together. All AI worker results are static examples; this app does not connect to an AI service.
-
-Live demo: https://kashishp-cell.github.io/my_prototype/
+my_prototype is a project-based workspace for organising ideas, project notes, plans and progress. AI assistance is not connected yet. The creation engines save only notes written by the user; they do not generate answers, search the web or verify information.
 
 ## Run locally
 
@@ -11,15 +9,13 @@ npm install
 npm run dev
 ```
 
-Create a production build with `npm run build`. The generated `dist/` folder is static and can be published with GitHub Pages or another static host. Vite uses relative asset paths for project Pages deployments.
+Create a static production build with `npm run build`. The `dist/` folder can be hosted on GitHub Pages or another static host. Vite uses relative asset paths for project Pages deployments.
 
-## Demo behavior
+## Data and privacy
 
-- Demo projects and saved ideas are stored in this browser's local storage.
-- Small TXT, Markdown, CSV and JSON files can be attached to a project; their text is stored in this browser (100 KB per file).
-- AI workers show clearly labelled sample responses. No external AI calls are made.
-- There is no account, cloud sync, payment flow or secret API key.
-- Use **Safety & privacy** to review data behavior or clear local demo data.
-- For student safety, physical builds involving risk should be planned with responsible adult supervision.
+- Projects and small text attachments are stored in the browser's local storage; there is no account or cloud sync.
+- Anyone with access to the same browser profile may be able to access its saved project data. Do not store sensitive or personally identifying information.
+- No AI provider keys or external AI service calls are included in this frontend.
+- Physical projects involving risk should be planned with responsible adult supervision.
 
-The frontend is kept separate from future service integrations. A production backend should keep provider credentials server-side (for example, in a Python/FastAPI service) and use an authenticated data store such as Supabase.
+Future AI integration should use a backend such as Python/FastAPI, keep provider credentials server-side, and use an authenticated data store such as Supabase.
